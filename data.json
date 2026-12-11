@@ -1,0 +1,582 @@
+{
+ "upd": "11/12/2026, 08h38",
+ "grade": {
+  "P": 2,
+  "M": 3,
+  "G": 5,
+  "GG": 7,
+  "XG": 9,
+  "EXG": 11,
+  "U": 8
+ },
+ "modelos": [
+  {
+   "id": "angel",
+   "nome": "Angel",
+   "cod": "3000",
+   "desc": "Top + calcinha",
+   "preco": 179.0,
+   "de": 299.7,
+   "tam": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "cores": [
+    {
+     "n": "Branco",
+     "h": "#f2efe8",
+     "f": "hq_angel_branco",
+     "e": {
+      "P": 4,
+      "M": 2,
+      "G": 1,
+      "GG": 5
+     },
+     "x": [
+      "hq_angel_branco_c"
+     ],
+     "src": "https://loja.desejolascivolingerie.com.br/biquini-angel-222.html",
+     "est": 50
+    },
+    {
+     "n": "Preto",
+     "h": "#151515",
+     "f": "hq_angel_preto",
+     "e": null,
+     "x": [
+      "hq_angel_preto_c"
+     ]
+    },
+    {
+     "n": "Rosa Neon",
+     "h": "#ff4f7a",
+     "f": "hq_angel_rosaneon",
+     "e": {
+      "P": 4,
+      "M": 1,
+      "G": 4,
+      "GG": 5
+     },
+     "x": [
+      "hq_angel_rosaneon_c"
+     ],
+     "src": "https://loja.desejolascivolingerie.com.br/biquini-angel-223.html",
+     "est": 210
+    },
+    {
+     "n": "Vermelho",
+     "h": "#c8102e",
+     "f": "hq_angel_vermelho",
+     "e": {
+      "P": 5,
+      "M": 2,
+      "G": 3,
+      "GG": 5
+     },
+     "x": [
+      "hq_angel_vermelho_c"
+     ],
+     "src": "https://loja.desejolascivolingerie.com.br/biquini-angel-221.html",
+     "est": 188
+    }
+   ]
+  },
+  {
+   "id": "capri",
+   "nome": "Capri",
+   "cod": "3017",
+   "desc": "Top + calcinha fio",
+   "preco": 129.0,
+   "de": 224.7,
+   "tam": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "EXG"
+   ],
+   "cores": [
+    {
+     "n": "Branco",
+     "h": "#f2efe8",
+     "f": "hq_capri_branco",
+     "e": {
+      "P": 8,
+      "M": 7,
+      "G": 7,
+      "GG": 7,
+      "EXG": 0
+     },
+     "x": [
+      "hq_capri_branco_c"
+     ],
+     "src": "https://loja.desejolascivolingerie.com.br/3017-biquini-capri-271.html",
+     "est": 50
+    },
+    {
+     "n": "Preto",
+     "h": "#151515",
+     "f": "p41",
+     "e": null
+    },
+    {
+     "n": "Vermelho",
+     "h": "#c8102e",
+     "f": "hq_capri_vermelho",
+     "e": null,
+     "x": [
+      "hq_capri_vermelho_c"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "capri-ca",
+   "nome": "Capri cintura alta",
+   "cod": "3018",
+   "desc": "Top + calcinha de cintura alta",
+   "preco": 139.0,
+   "tam": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "cores": [
+    {
+     "n": "Branco",
+     "h": "#f2efe8",
+     "f": "hq_capri_ca_branco",
+     "e": null,
+     "x": [
+      "hq_capri_ca_branco_c"
+     ]
+    },
+    {
+     "n": "Preto",
+     "h": "#151515",
+     "f": "hq_capri_ca_preto",
+     "e": null,
+     "x": [
+      "hq_capri_ca_preto_c"
+     ]
+    },
+    {
+     "n": "Vermelho",
+     "h": "#c8102e",
+     "f": "hq_capri_ca_vermelho",
+     "e": null,
+     "x": [
+      "hq_capri_ca_vermelho_c"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "jade",
+   "nome": "Jade",
+   "cod": "2257",
+   "desc": "Top + calcinha",
+   "preco": 99.0,
+   "de": 194.7,
+   "tam": [
+    "P",
+    "M",
+    "G",
+    "GG",
+    "XG"
+   ],
+   "cores": [
+    {
+     "n": "Laranja Neon",
+     "h": "#ff6a1a",
+     "f": "p102",
+     "e": {
+      "P": 5,
+      "M": 1,
+      "G": 5,
+      "GG": 5,
+      "XG": 5
+     },
+     "src": "https://loja.desejolascivolingerie.com.br/biquini-jade-212.html",
+     "est": 1
+    },
+    {
+     "n": "Preto",
+     "h": "#151515",
+     "f": "p103",
+     "e": {
+      "P": 4,
+      "M": 4,
+      "G": 5,
+      "GG": 5,
+      "XG": 5
+     },
+     "src": "https://loja.desejolascivolingerie.com.br/biquini-jade-210.html",
+     "est": 138
+    },
+    {
+     "n": "Rosa Danoninho",
+     "h": "#f7b6c2",
+     "f": "p104",
+     "e": {
+      "P": 5,
+      "M": 4,
+      "G": 4,
+      "GG": 5,
+      "XG": 5
+     },
+     "src": "https://loja.desejolascivolingerie.com.br/biquini-jade-211.html",
+     "est": 147
+    },
+    {
+     "n": "Verde Bambu",
+     "h": "#3f9a3a",
+     "f": "p105",
+     "e": null
+    }
+   ]
+  },
+  {
+   "id": "miami",
+   "nome": "Miami",
+   "cod": "3024",
+   "desc": "Top + calcinha",
+   "preco": 79.9,
+   "de": 179.9,
+   "tam": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "cores": [
+    {
+     "n": "Amarelo",
+     "h": "#f6d500",
+     "f": "hq_miami_amarelo",
+     "e": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+     },
+     "x": [
+      "hq_miami_amarelo_c",
+      "hq_miami_amarelo_2"
+     ],
+     "src": "https://loja.desejolascivolingerie.com.br/biquini-miami-352.html",
+     "est": 6
+    },
+    {
+     "n": "Azul Bebê",
+     "h": "#a9d4ef",
+     "f": "hq_miami_azulbebe",
+     "e": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+     },
+     "x": [
+      "hq_miami_azulbebe_c",
+      "hq_miami_azulbebe_2"
+     ],
+     "src": "https://loja.desejolascivolingerie.com.br/biquini-miami-352.html",
+     "est": 29
+    },
+    {
+     "n": "Verde Água",
+     "h": "#9fe3d6",
+     "f": "hq_miami_verdeagua",
+     "e": {
+      "P": 5,
+      "M": 5,
+      "G": 5,
+      "GG": 5
+     },
+     "x": [
+      "hq_miami_verdeagua_c"
+     ],
+     "src": "https://loja.desejolascivolingerie.com.br/biquini-miami-352.html",
+     "est": 168
+    }
+   ]
+  },
+  {
+   "id": "mykonos",
+   "nome": "Mykonos",
+   "cod": "3030",
+   "desc": "Top + calcinha",
+   "preco": 149.0,
+   "tam": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "opc": {
+    "label": "+ Saia Mykonos (cód. 3035)",
+    "preco": 198.9,
+    "txt": "Combo biquíni + saia"
+   },
+   "cores": [
+    {
+     "n": "Azul",
+     "h": "#1f4fd1",
+     "f": "hq_myk_azul",
+     "fc": "p171",
+     "e": null,
+     "x": [
+      "hq_myk_azul_c",
+      "hq_myk_azul_2"
+     ]
+    },
+    {
+     "n": "Coral",
+     "h": "#ff5a5f",
+     "f": "p165",
+     "e": null
+    },
+    {
+     "n": "Lilás",
+     "h": "#c4a3d9",
+     "f": "hq_myk_lilas",
+     "fc": "p172",
+     "e": null,
+     "x": [
+      "hq_myk_lilas_c"
+     ]
+    },
+    {
+     "n": "Prateado",
+     "h": "#c9ccd1",
+     "f": "hq_myk_prateado",
+     "e": null,
+     "x": [
+      "hq_myk_prateado_c"
+     ]
+    },
+    {
+     "n": "Preto",
+     "h": "#151515",
+     "f": "p168",
+     "e": null
+    },
+    {
+     "n": "Verde Água",
+     "h": "#9fe3d6",
+     "f": "hq_myk_verdeagua",
+     "fc": "p173",
+     "e": null
+    },
+    {
+     "n": "Vermelho",
+     "h": "#c8102e",
+     "f": "hq_myk_vermelho",
+     "fc": "p174",
+     "e": null,
+     "x": [
+      "hq_myk_vermelho_c",
+      "hq_myk_vermelho_2"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "olimpia",
+   "nome": "Olímpia",
+   "cod": "3033",
+   "desc": "Biquíni tamanho único",
+   "preco": 89.0,
+   "tam": [
+    "U"
+   ],
+   "opc": {
+    "label": "+ Saída de praia Olímpia (cód. 3031)",
+    "preco": 488.0,
+    "txt": "Combo biquíni + saída de praia"
+   },
+   "cores": [
+    {
+     "n": "Azul",
+     "h": "#1f4fd1",
+     "f": null,
+     "fc": "p187",
+     "e": {
+      "U": 10
+     },
+     "src": "https://loja.desejolascivolingerie.com.br/3033biquini-olimpia-425.html",
+     "est": 245
+    },
+    {
+     "n": "Branco",
+     "h": "#f2efe8",
+     "f": null,
+     "e": {
+      "U": 7
+     },
+     "nocombo": 1,
+     "src": "https://loja.desejolascivolingerie.com.br/3033biquini-olimpia-425.html",
+     "est": 50
+    },
+    {
+     "n": "Lilás",
+     "h": "#c4a3d9",
+     "f": null,
+     "e": {
+      "U": 6
+     },
+     "nocombo": 1,
+     "src": "https://loja.desejolascivolingerie.com.br/3033biquini-olimpia-425.html",
+     "est": 106
+    },
+    {
+     "n": "Onça",
+     "h": "#b07a3a",
+     "f": null,
+     "fc": "p188",
+     "e": {
+      "U": 5
+     },
+     "src": "https://loja.desejolascivolingerie.com.br/3033biquini-olimpia-425.html",
+     "est": 251
+    },
+    {
+     "n": "Verde Água",
+     "h": "#9fe3d6",
+     "f": null,
+     "fc": "p189",
+     "e": null
+    },
+    {
+     "n": "Vermelho",
+     "h": "#c8102e",
+     "f": null,
+     "fc": "p190",
+     "e": {
+      "U": 1
+     },
+     "src": "https://loja.desejolascivolingerie.com.br/3033biquini-olimpia-425.html",
+     "est": 188
+    }
+   ]
+  },
+  {
+   "id": "sasha",
+   "nome": "Sasha",
+   "cod": "2239",
+   "desc": "Top + calcinha",
+   "preco": 89.0,
+   "tam": [
+    "P",
+    "M",
+    "G",
+    "GG"
+   ],
+   "cores": [
+    {
+     "n": "Pink",
+     "h": "#e0479e",
+     "f": "hq_sasha_pink_1",
+     "e": {
+      "P": 4,
+      "M": 4,
+      "G": 4,
+      "GG": 4
+     },
+     "src": "https://loja.desejolascivolingerie.com.br/biquini-sasha-156.html",
+     "est": 205,
+     "x": [
+      "hq_sasha_pink_2",
+      "hq_sasha_pink_3"
+     ],
+     "fc": "p198"
+    },
+    {
+     "n": "Verde",
+     "h": "#2bb59a",
+     "f": "hq_sasha_verde_1",
+     "e": {
+      "P": 6,
+      "M": 7,
+      "G": 10,
+      "GG": 11
+     },
+     "src": "https://loja.desejolascivolingerie.com.br/biquini-sasha-158.html",
+     "est": 207,
+     "x": [
+      "hq_sasha_verde_2"
+     ],
+     "fc": "p199"
+    },
+    {
+     "n": "Prata",
+     "h": "#d9d9de",
+     "f": null,
+     "e": null,
+     "fc": "p200"
+    },
+    {
+     "n": "Vermelho",
+     "h": "#8e1a2a",
+     "f": "hq_sasha_verm_1",
+     "e": {
+      "P": 8,
+      "M": 11,
+      "G": 16,
+      "GG": 11
+     },
+     "src": "https://loja.desejolascivolingerie.com.br/biquini-sasha-155.html",
+     "est": 204,
+     "x": [
+      "hq_sasha_verm_3",
+      "hq_sasha_verm_2"
+     ]
+    },
+    {
+     "n": "Azul",
+     "h": "#5fbcd3",
+     "f": "hq_sasha_azul_1",
+     "e": {
+      "P": 6,
+      "M": 0,
+      "G": 9,
+      "GG": 11
+     },
+     "src": "https://loja.desejolascivolingerie.com.br/biquini-sasha-157.html",
+     "est": 206,
+     "x": [
+      "hq_sasha_azul_2",
+      "hq_sasha_azul_3"
+     ]
+    },
+    {
+     "n": "Azul Royal",
+     "h": "#2340b8",
+     "f": "hq_sasha_royal_1",
+     "e": {
+      "P": 8,
+      "M": 6,
+      "G": 8,
+      "GG": 8
+     },
+     "src": "https://loja.desejolascivolingerie.com.br/biquini-sasha-159.html",
+     "est": 208,
+     "x": [
+      "hq_sasha_royal_2",
+      "hq_sasha_royal_3"
+     ],
+     "nocombo": 1
+    }
+   ],
+   "opc": {
+    "label": "+ Saia Sasha (cód. 2239S)",
+    "preco": 158.0,
+    "txt": "Combo biquíni + saia"
+   }
+  }
+ ]
+}
