@@ -72,10 +72,12 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 </svg>
 
 <style>
-.cover{position:relative;max-width:620px;margin:0 auto;padding:clamp(0px,2vw,18px) 0 6px;text-align:center}
-.cover img{display:block;width:100%;height:auto;max-height:calc(100vh - 110px);object-fit:contain;margin:0 auto;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.cover{position:relative;height:100vh;height:100svh;min-height:520px;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:clamp(14px,3svh,28px);padding:clamp(10px,3svh,28px) 0;overflow:hidden;isolation:isolate}
+.cbg{position:absolute;inset:-40px;width:calc(100% + 80px);height:calc(100% + 80px);object-fit:cover;filter:blur(22px) brightness(.38) saturate(1.1);z-index:-1}
+.cover::after{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(120% 80% at 50% 45%,transparent 40%,rgba(7,5,5,.75))}
+.cfg{display:block;width:min(122vw,calc((100svh - 130px)*.8),620px);max-width:none;height:auto;object-fit:contain;box-shadow:0 18px 50px rgba(0,0,0,.7);flex:0 1 auto;min-height:0}
 .sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
-.go{display:inline-flex;align-items:center;gap:8px;margin:14px auto 4px;padding:12px 26px;min-height:48px;border-radius:999px;border:1.5px solid var(--gold);background:linear-gradient(180deg,#6b1422,#3d0a12);color:var(--gold3);font-family:"Cormorant Garamond",serif;font-style:italic;font-size:21px;text-decoration:none}
+.go{flex:none;display:inline-flex;align-items:center;gap:8px;margin:0;padding:12px 26px;min-height:48px;border-radius:999px;border:1.5px solid var(--gold);background:linear-gradient(180deg,#6b1422,#3d0a12);color:var(--gold3);font-family:"Cormorant Garamond",serif;font-style:italic;font-size:21px;text-decoration:none}
 .go svg{width:20px;height:20px;animation:bob 1.6s ease-in-out infinite}
 @keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
 #pecas{scroll-margin-top:0}
@@ -90,8 +92,9 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 @media(max-width:600px){.d-tr{opacity:.9;width:110px;height:110px}.d-bl{width:96px;height:96px;bottom:-18px;left:-14px}.hero{padding-bottom:58px}.hero p{font-size:15px}}
 </style>
 <header class="cover">
+  <img class="cbg" src="img/capa.jpg" alt="" aria-hidden="true">
   <h1 class="sr">Bazar de Natal Desejo Lascivo: últimas peças, sem reposição</h1>
-  <img src="img/capa.jpg" width="1100" height="1375" alt="Desejo Lascivo Lingerie, Bazar de Natal: seus desejos com condições imperdíveis. Últimas peças, sem reposição. Modelos, cores e tamanhos selecionados. Garanta suas favoritas pelo WhatsApp.">
+  <img class="cfg" src="img/capa.jpg" width="1100" height="1375" alt="Desejo Lascivo Lingerie, Bazar de Natal: seus desejos com condições imperdíveis. Últimas peças, sem reposição. Modelos, cores e tamanhos selecionados. Garanta suas favoritas pelo WhatsApp.">
   <a class="go" href="#pecas">Ver as peças <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
 </header>
 
