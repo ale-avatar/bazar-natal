@@ -72,17 +72,16 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 </svg>
 
 <style>
-.hd{position:relative;max-width:1100px;margin:0 auto;padding:clamp(22px,4vw,34px) 70px 6px;text-align:center}
-.hc{position:absolute;top:10px;width:clamp(54px,9vw,96px);height:auto;filter:drop-shadow(0 3px 6px #000)}
-.hc.l{left:max(2vw,8px)}.hc.r{right:max(2vw,8px);transform:scaleX(-1)}
-.brand{font-family:"Pinyon Script",cursive;font-size:clamp(30px,5vw,44px);line-height:1;font-weight:400}
-.brand small{display:block;font-family:Jost;font-size:11px;letter-spacing:.32em;color:var(--gold);margin-top:4px}
-.hd h1{font-size:clamp(40px,7vw,68px);margin-top:10px;filter:drop-shadow(0 2px 0 rgba(0,0,0,.6))}
-.hd .dv{display:block;width:min(220px,60%);height:14px;margin:10px auto 6px}
-.ribbon{display:flex;align-items:center;justify-content:center;gap:14px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:clamp(18px,2.6vw,22px);color:var(--gold3)}
+.cover{position:relative;max-width:620px;margin:0 auto;padding:clamp(0px,2vw,18px) 0 6px;text-align:center}
+.cover img{display:block;width:100%;height:auto;max-height:calc(100vh - 110px);object-fit:contain;margin:0 auto;box-shadow:0 20px 60px rgba(0,0,0,.6)}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.go{display:inline-flex;align-items:center;gap:8px;margin:14px auto 4px;padding:12px 26px;min-height:48px;border-radius:999px;border:1.5px solid var(--gold);background:linear-gradient(180deg,#6b1422,#3d0a12);color:var(--gold3);font-family:"Cormorant Garamond",serif;font-style:italic;font-size:21px;text-decoration:none}
+.go svg{width:20px;height:20px;animation:bob 1.6s ease-in-out infinite}
+@keyframes bob{0%,100%{transform:translateY(0)}50%{transform:translateY(4px)}}
+#pecas{scroll-margin-top:0}
+.ribbon{display:flex;align-items:center;justify-content:center;gap:14px;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:22px;color:var(--gold3)}
 .ribbon::before,.ribbon::after{content:"";height:1px;width:clamp(30px,8vw,90px);background:linear-gradient(90deg,transparent,var(--gold2))}
 .ribbon::after{transform:scaleX(-1)}
-@media(max-width:600px){.hd{padding-inline:56px}.hd .ribbon{font-size:17px;gap:8px}.hd .ribbon::before,.hd .ribbon::after{width:18px}}
 .days{display:flex;gap:8px;overflow-x:auto;padding:24px 2px 6px;scroll-snap-type:x mandatory;justify-content:safe center}
 .day{flex:none;scroll-snap-align:start;border:1px solid var(--line);border-radius:12px;padding:8px 14px;text-align:center;min-width:92px;background:rgba(0,0,0,.45);color:var(--mut);font-size:14px}
 .day b{display:block;font-family:"Cormorant Garamond",serif;font-style:italic;font-size:21px;color:var(--ink)}
@@ -90,12 +89,10 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .day.on b{color:var(--gold3)}
 @media(max-width:600px){.d-tr{opacity:.9;width:110px;height:110px}.d-bl{width:96px;height:96px;bottom:-18px;left:-14px}.hero{padding-bottom:58px}.hero p{font-size:15px}}
 </style>
-<header class="hd">
-  <img class="hc l" src="deco/corner.webp" alt=""><img class="hc r" src="deco/corner.webp" alt="">
-  <div class="brand"><span class="gt">Desejo Lascivo</span><small>LUXURY LINGERIE</small></div>
-  <h1 class="gt">Bazar de Natal</h1>
-  <svg class="dv"><use href="#div"/></svg>
-  <div class="ribbon">Últimas peças • Sem reposição</div>
+<header class="cover">
+  <h1 class="sr">Bazar de Natal Desejo Lascivo: últimas peças, sem reposição</h1>
+  <img src="img/capa.jpg" width="1100" height="1375" alt="Desejo Lascivo Lingerie, Bazar de Natal: seus desejos com condições imperdíveis. Últimas peças, sem reposição. Modelos, cores e tamanhos selecionados. Garanta suas favoritas pelo WhatsApp.">
+  <a class="go" href="#pecas">Ver as peças <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg></a>
 </header>
 
 <style>
@@ -106,7 +103,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .sep{flex:none;width:1px;height:26px;background:var(--line);margin:0 4px}
 .lbl{flex:none;color:var(--mut);font-size:13px}
 </style>
-<div class="bar"><div class="wrap" id="filters"></div></div>
+<div class="bar" id="pecas"><div class="wrap" id="filters"></div></div>
 
 <style>
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:26px;padding-block:28px}
@@ -198,6 +195,7 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 <style>
 .foot{border-top:1px solid var(--line);padding:24px 0 30px;color:var(--mut);font-size:13px;text-align:center}
 .foot p{margin:4px 0}
+.dock[hidden]{display:none}
 .dock{position:fixed;left:0;right:0;bottom:0;z-index:9;background:linear-gradient(transparent,rgba(11,7,8,.96) 30%);padding:14px max(4vw,14px) max(14px,env(safe-area-inset-bottom))}
 .dock button{width:100%;max-width:560px;margin:0 auto;display:flex;justify-content:space-between;align-items:center;min-height:56px;border-radius:999px;border:1px solid var(--gold);background:linear-gradient(180deg,var(--gold3),var(--gold2));color:#1a0d0f;font-weight:600;font-size:16px;padding:0 18px}
 .dock button[disabled]{background:#1d1114;color:var(--mut);border-color:var(--line)}
@@ -327,7 +325,7 @@ function renderGrid(){
 }
 function renderBag(){
   const n=bag.reduce((a,b)=>a+b.q,0),t=bag.reduce((a,b)=>a+b.q*b.p,0);
-  $("openBag").disabled=!n;
+  $("openBag").disabled=!n;document.querySelector(".dock").hidden=!n;
   $("bagN").textContent=n?`Ver sacola · ${n} ${n>1?"peças":"peça"}`:"Sacola vazia";
   $("bagT").textContent=n?brl(t):"";
   $("total").textContent=brl(t);
