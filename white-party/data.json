@@ -1,0 +1,1701 @@
+{
+"upd": "12/12/2026, 16h11",
+"cats": [
+"Lingerie",
+"Bodies",
+"Noite e festa",
+"Praia",
+"Calcinhas",
+"Acessórios"
+],
+"modelos": [
+{
+"id": "2280",
+"nome": "Valentina",
+"desc": "Cropped",
+"cod": "2280",
+"preco": 389.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/12/20260209111806_54281329copia_e0.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/12/20260209111806_5628429_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2297",
+"nome": "Glória",
+"desc": "Corset",
+"cod": "2297",
+"preco": 329.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20261027132959_6ae0d187ca3e8.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20261027133053_6ae0d1bd083ca.jpg"
+],
+"e": null
+},
+{
+"n": "Marfim",
+"h": "#efe3c6",
+"f": null,
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "2268",
+"nome": "Eva",
+"desc": "Conjunto",
+"cod": "2268",
+"preco": 299.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/12/20260304143449_17228729_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/12/20260304143623_17328829_e0.jpg"
+],
+"e": null
+},
+{
+"n": "Off White",
+"h": "#f3ecdc",
+"f": null,
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "2285",
+"nome": "Alice",
+"desc": "Cropped",
+"cod": "2285",
+"preco": 279.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260603102559_12428829_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260603103041_12628429_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "1010",
+"nome": "Katrina",
+"desc": "Conjunto",
+"cod": "1010",
+"preco": 269.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20240909130017_3228529_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20240909130016_6328529_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20240909130016_6428229_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20240909130017_3428129_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20240909130016_3528229_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "6015",
+"nome": "Layka",
+"desc": "Conjunto",
+"cod": "6015",
+"preco": 249.9,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20250527145743_1528229_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20250527145743_13281029_e.jpg"
+],
+"e": {
+"P": 5,
+"M": 5,
+"G": 5,
+"GG": 5,
+"EXG": 0
+}
+}
+]
+},
+{
+"id": "2298",
+"nome": "Marina",
+"desc": "Conjunto",
+"cod": "2298",
+"preco": 199.9,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20261027144233_6ae0e289a3dbe.jpeg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20261027144233_6ae0e289af452.jpeg"
+],
+"e": {
+"P": 5,
+"M": 5,
+"G": 5,
+"GG": 5,
+"EXG": 5
+}
+},
+{
+"n": "Marfim",
+"h": "#efe3c6",
+"f": null,
+"x": [],
+"e": {
+"P": 0,
+"M": 0,
+"G": 0,
+"GG": 0,
+"EXG": 5
+}
+}
+]
+},
+{
+"id": "2256",
+"nome": "Daphne",
+"desc": "Conjunto",
+"cod": "2256",
+"preco": 199.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260617150939_6a32e2e39e451.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260617150935_6a32e2df421f2.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2275",
+"nome": "Sophia",
+"desc": "Conjunto",
+"cod": "2275",
+"preco": 199.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/12/20260609094156_84281129_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/12/20260609094155_8528929_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/12/20260513180724_whatsappimage20260509at20580328129_e.jpeg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2286",
+"nome": "Melissa",
+"desc": "Conjunto",
+"cod": "2286",
+"preco": 199.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260603102307_13428929_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260603102307_13228729_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2232",
+"nome": "Thaís",
+"desc": "Conjunto",
+"cod": "2232",
+"preco": 189.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20261027144808_6ae0e3d820082.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20261027144808_6ae0e3d810afb.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20261027144808_6ae0e3d80b624.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2269",
+"nome": "Michelli",
+"desc": "Cropped",
+"cod": "2269",
+"preco": 189.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/12/20250417104847_3228429_e.jpg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "2296",
+"nome": "Adelle",
+"desc": "Corselet",
+"cod": "2296",
+"preco": 189.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260922133742_6ab2aed69365d.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260922133742_6ab2aed687dbb.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2279",
+"nome": "Fuji",
+"desc": "Conjunto",
+"cod": "2279",
+"preco": 189.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20250617162535_8328829_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20250617162535_8428329_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20250617162535_81281029_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "6010",
+"nome": "Trycia",
+"desc": "Conjunto",
+"cod": "6010",
+"preco": 169.9,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20240209153655_6010cores281229.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20240209153654_6010cores281029.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20240209153651_6010cores28129.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20240209153655_6010cores281129.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2274",
+"nome": "Ariadne",
+"desc": "Conjunto",
+"cod": "2274",
+"preco": 169.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20250925171857_9128529_e.jpg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "2276",
+"nome": "Steffany",
+"desc": "Conjunto",
+"cod": "2276",
+"preco": 169.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/12/20251127153635_10228629_e.jpg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "6003",
+"nome": "Amanda",
+"desc": "Conjunto",
+"cod": "6003",
+"preco": 149.9,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212135923_6003branco28129_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212135924_6003branco28229_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212135924_6003branco28329_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2247",
+"nome": "Beatriz",
+"desc": "Conjunto",
+"cod": "2247",
+"preco": 149.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20230521105208_24228129_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20230521113717_24228129_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20230521114130_24228129_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20230521105208_252_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2250",
+"nome": "Ketlyn",
+"desc": "Conjunto",
+"cod": "2250",
+"preco": 149.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20230810132557_13328129_e1.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20230810132432_13128129_e0.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20230810132557_134_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20230810132556_13228129_e0.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2262",
+"nome": "Sansarah",
+"desc": "Conjunto",
+"cod": "2262",
+"preco": 149.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20231212142404_2262branco28129_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20231212142404_2262branco28229_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2264",
+"nome": "Endora com pasties",
+"desc": "Conjunto",
+"cod": "2264",
+"preco": 149.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20231215182503_2264branco28229_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20231214165103_226528229_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20231215182503_2264branco28129_e.jpg"
+],
+"e": {
+"P": 3,
+"M": 6,
+"G": 14,
+"GG": 4,
+"EXG": 0
+}
+}
+]
+},
+{
+"id": "2291",
+"nome": "Charlotte",
+"desc": "Espartilho",
+"cod": "2291",
+"preco": 149.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260612111117_6a2c138532bd2.jpg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "2255",
+"nome": "Marrie",
+"desc": "Cropped",
+"cod": "2255",
+"preco": 139.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20240909131322_4228329_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20240909131322_4328329_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20240909131322_4428529_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2218",
+"nome": "Lari",
+"desc": "Cropped",
+"cod": "2218",
+"preco": 129.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20241108103241_5328329_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20241108103242_5428529_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20241108103241_26_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2231",
+"nome": "Vitória",
+"desc": "Conjunto",
+"cod": "2231",
+"preco": 124.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20261027140020_6ae0d8a42e1d8.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20261027140020_6ae0d8a41a776.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20261027140020_6ae0d8a423a10.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2238",
+"nome": "Viviane",
+"desc": "Conjunto",
+"cod": "2238",
+"preco": 119.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Prata",
+"h": "linear-gradient(135deg,#f4f4f4,#b9b9b9 55%,#8a8a8a)",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/3/20231026171711_3228229_e0.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/3/20231026171713_3328229_e0.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/3/20231026171715_3428229_e0.jpg"
+],
+"e": null
+},
+{
+"n": "Dourado",
+"h": "linear-gradient(135deg,#f1dfa8,#c9a35a 55%,#8c6a2c)",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/3/20231026171710_3128229_e0.jpg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "2201",
+"nome": "Doroty",
+"desc": "Conjunto",
+"cod": "2201",
+"preco": 89.9,
+"tam": [
+"P",
+"M",
+"G",
+"GG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260908085857_6a9ff881af3af.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260908085857_6a9ff881650da.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2267",
+"nome": "Sayury",
+"desc": "Conjunto",
+"cod": "2267",
+"preco": 89.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20240327201933_ensaio1928229_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20240327201933_ensaio19281629_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20240327201934_ensaio19281529_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2271",
+"nome": "Blanche",
+"desc": "Conjunto",
+"cod": "2271",
+"preco": 89.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/12/20250311154955_whatsappimage20250311at133155_e.jpeg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/9/20240719134407_conjuntoblanch2271azulcintaligachocker28329_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2287",
+"nome": "Patrícia",
+"desc": "Corselet",
+"cod": "2287",
+"preco": 89.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/15/20260609094447_15428829_e.jpg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "2290",
+"nome": "Fuji",
+"desc": "Saia",
+"cod": "2290",
+"preco": 89.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260617145816_6a32e0385d168.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260617145816_6a32e038aa3f4.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "1012",
+"nome": "Fetiche",
+"desc": "Saia",
+"cod": "1012",
+"preco": 69.9,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/2/20240909182407_6128529_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/2/20230622093959_desejo3_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/2/20230622093959_desejo4_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2040",
+"nome": "Mauna",
+"desc": "Conjunto",
+"cod": "2040",
+"preco": 69.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/10/20240520085636_142_e.jpg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "1051",
+"nome": "Anitta",
+"desc": "Bolero",
+"cod": "1051",
+"preco": 69.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20230609172426_244_e.jpg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "7036",
+"nome": "Anitta Arrastão",
+"desc": "Cropped",
+"cod": "7036",
+"preco": 64.9,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/2/20230612194608_33_e1.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/2/20230612194607_31_e0.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "6009",
+"nome": "Laika",
+"desc": "Body",
+"cod": "6009",
+"preco": 199.9,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Bodies",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212135929_6009white28529_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212135928_6009white28129_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212135928_6009white28229_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212135929_6009white28329_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212135929_6009white28429_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2254",
+"nome": "Devily com máscara",
+"desc": "Body",
+"cod": "2254",
+"preco": 199.0,
+"tam": [
+"U"
+],
+"cat": "Bodies",
+"cores": [
+{
+"n": "Branco pelúcia",
+"h": "#fffefb",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20250625115822_11328829_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20250625115822_11428729_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20250625115823_14428529_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2292",
+"nome": "Marrie",
+"desc": "Body",
+"cod": "2292",
+"preco": 189.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG"
+],
+"cat": "Bodies",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260723165953_6a6272b9e98ec.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260723165953_6a6272b9b9d15.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "1057",
+"nome": "Daniela",
+"desc": "Body",
+"cod": "1057",
+"preco": 169.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Bodies",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/13/20250415155942_9528329_e.jpg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "1056",
+"nome": "Ibiza",
+"desc": "Body",
+"cod": "1056",
+"preco": 169.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Bodies",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/13/20251125151750_23281129_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/13/20251125151750_2528829_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20241206163249_15228229_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "6000",
+"nome": "Dakota",
+"desc": "Vestido",
+"cod": "6000",
+"preco": 359.9,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Noite e festa",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212142304_6000branco28429_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212142304_6000branco28129_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212142305_6000branco28529_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212142304_6000branco28229_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212142305_6000branco28329_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "1016",
+"nome": "Lush",
+"desc": "Robe",
+"cod": "1016",
+"preco": 229.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Noite e festa",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20230609162702_101_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20230609162702_102_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20230609162703_103_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20231017120801_102_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20231017120800_101_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20231017120801_103_e.jpg"
+],
+"e": {
+"P": 0,
+"M": 5,
+"G": 5,
+"GG": 0,
+"EXG": 0
+}
+}
+]
+},
+{
+"id": "2261",
+"nome": "Marrie",
+"desc": "Camisola",
+"cod": "2261",
+"preco": 219.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Noite e festa",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20241108104442_6428529_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20241108104442_6628129_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20250401144714_6428529_ecopia_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20250401144714_6628129_ecopia_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "6012",
+"nome": "Maysa",
+"desc": "Vestido",
+"cod": "6012",
+"preco": 189.9,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Noite e festa",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20240607130432_7228229_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20240607130432_7428129_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20240607130432_7328129_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "6007",
+"nome": "Erika",
+"desc": "Saia",
+"cod": "6007",
+"preco": 139.9,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Noite e festa",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212140701_6007branca28129_e0.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212140702_6007branca28329_e0.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212140701_6007branca28229_e0.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20231212140702_6007branca28429_e0.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2237",
+"nome": "Viviane",
+"desc": "Saia",
+"cod": "2237",
+"preco": 89.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG"
+],
+"cat": "Noite e festa",
+"cores": [
+{
+"n": "Dourado",
+"h": "linear-gradient(135deg,#f1dfa8,#c9a35a 55%,#8c6a2c)",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/3/20230609164620_foto30012023072032_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/3/20230609164601_foto30012023071213_e.jpg"
+],
+"e": null
+},
+{
+"n": "Prata",
+"h": "linear-gradient(135deg,#f4f4f4,#b9b9b9 55%,#8a8a8a)",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/3/20231026171729_4128329_e1.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/3/20231026171739_4228229_e2.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/3/20231026171756_4328129_e1.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "3000",
+"nome": "Angel",
+"desc": "Biquíni",
+"cod": "3000",
+"preco": 179.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG"
+],
+"cat": "Praia",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20231117183312_300028229_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20231123123548_10128129_e1.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20231123123549_10228129_e2.jpg"
+],
+"e": {
+"P": 4,
+"M": 2,
+"G": 1,
+"GG": 5
+}
+}
+]
+},
+{
+"id": "3030",
+"nome": "Mykonos",
+"desc": "Biquíni",
+"cod": "3030",
+"preco": 149.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG"
+],
+"cat": "Praia",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20260209170131_13228529_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20260209170131_12228729_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "3018",
+"nome": "Capri Hotpant",
+"desc": "Biquíni",
+"cod": "3018",
+"preco": 139.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Praia",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20240123130744_3018branco28329_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20240123130747_3018branco28429_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "3017",
+"nome": "Capri",
+"desc": "Biquíni",
+"cod": "3017",
+"preco": 129.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Praia",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20240123125449_3017branco28229_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20240123125448_3017branco28129_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20240123130747_3018branco28429_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20240123130743_3018branco28229_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2239",
+"nome": "Sasha",
+"desc": "Biquíni",
+"cod": "2239",
+"preco": 89.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG"
+],
+"cat": "Praia",
+"cores": [
+{
+"n": "Gold",
+"h": "linear-gradient(135deg,#f1dfa8,#c9a35a 55%,#8c6a2c)",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20230817160355_foto27012023094525_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20230817160354_foto27012023094326_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20230817160736_foto27012023112928_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20230817160735_foto27012023113345_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "2239s",
+"nome": "Sasha",
+"desc": "Saia",
+"cod": "2239S",
+"preco": 69.0,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Praia",
+"cores": [
+{
+"n": "Gold",
+"h": "linear-gradient(135deg,#f1dfa8,#c9a35a 55%,#8c6a2c)",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20230828210024_62_e2.jpg",
+"x": [],
+"e": {
+"P": 6,
+"M": 6,
+"G": 12,
+"GG": 7,
+"EXG": 0
+}
+}
+]
+},
+{
+"id": "1019",
+"nome": "Desejo",
+"desc": "Calcinha",
+"cod": "1019",
+"preco": 49.0,
+"tam": [
+"U"
+],
+"cat": "Calcinhas",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/5/20230810100827_91_e0.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/5/20230810100828_92_e0.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/5/20230810100828_93_e0.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "1014",
+"nome": "Baby",
+"desc": "Calcinha",
+"cod": "1014",
+"preco": 39.0,
+"tam": [
+"U"
+],
+"cat": "Calcinhas",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/5/20250408101647_11281129_e1.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/5/20250408101647_1228729_e.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "1062",
+"nome": "Tiffany",
+"desc": "Calcinha",
+"cod": "1062",
+"preco": 39.0,
+"tam": [
+"U"
+],
+"cat": "Calcinhas",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/5/20250408100533_8328529_e.jpg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "1036",
+"nome": "Nina",
+"desc": "Calcinha",
+"cod": "1036",
+"preco": 34.0,
+"tam": [
+"U"
+],
+"cat": "Calcinhas",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/5/20261014204735_6ad01497eaeb4.jpg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "1033",
+"nome": "Patrícia",
+"desc": "Calcinha",
+"cod": "1033",
+"preco": 29.9,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG",
+"U"
+],
+"cat": "Calcinhas",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/5/20260513181502_whatsappimage20260509at21014828229copia_e0.jpeg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "7017",
+"nome": "Endora",
+"desc": "Cinta-liga",
+"cod": "7017",
+"preco": 129.9,
+"tam": [
+"U"
+],
+"cat": "Acessórios",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/2/20240103153934_2265kit28229_e0.jpg",
+"x": [],
+"e": {
+"U": 5
+}
+}
+]
+},
+{
+"id": "7039",
+"nome": "Diamond",
+"desc": "Cinta-liga",
+"cod": "7039",
+"preco": 99.9,
+"tam": [
+"U"
+],
+"cat": "Acessórios",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/2/20230609171139_desejo14_e.jpg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "7008",
+"nome": "Melissa",
+"desc": "Cinta-liga",
+"cod": "7008",
+"preco": 89.9,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Acessórios",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/15/20260608095352_13628429_e.jpg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "7060",
+"nome": "Flowers",
+"desc": "Chocker",
+"cod": "7060",
+"preco": 39.9,
+"tam": [
+"U"
+],
+"cat": "Acessórios",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/2/20250115162858_whatsappimage20241212at12351228129_e.jpeg",
+"x": [],
+"e": {
+"U": 5
+}
+}
+]
+},
+{
+"id": "7012",
+"nome": "Lovely",
+"desc": "Chocker",
+"cod": "7012",
+"preco": 29.9,
+"tam": [
+"U"
+],
+"cat": "Acessórios",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/15/20251023125801_10228529_e.jpg",
+"x": [],
+"e": {
+"U": 1
+}
+}
+]
+}
+]
+}
