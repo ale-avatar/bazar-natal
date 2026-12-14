@@ -10,66 +10,6 @@
 ],
 "modelos": [
 {
-"id": "2030",
-"nome": "Grace",
-"desc": "Conjunto",
-"cod": "2030",
-"preco": 69.0,
-"de": 269.7,
-"tam": [
-"P",
-"M",
-"GG",
-"EXG"
-],
-"cat": "Lingerie",
-"cores": [
-{
-"n": "Branco",
-"h": "#fbfaf6",
-"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/10/20240520084553_182_e.jpg",
-"x": [],
-"e": {
-"P": 7,
-"M": 2,
-"GG": 5,
-"EXG": 6
-}
-}
-]
-},
-{
-"id": "2040",
-"nome": "Mauna",
-"desc": "Conjunto",
-"cod": "2040",
-"preco": 69.0,
-"de": 269.7,
-"tam": [
-"P",
-"M",
-"G",
-"GG",
-"EXG"
-],
-"cat": "Lingerie",
-"cores": [
-{
-"n": "Branco",
-"h": "#fbfaf6",
-"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/10/20240520085636_142_e.jpg",
-"x": [],
-"e": {
-"P": 9,
-"M": 15,
-"G": 5,
-"GG": 5,
-"EXG": 2
-}
-}
-]
-},
-{
 "id": "2271",
 "nome": "Blanche",
 "desc": "Conjunto",
