@@ -173,19 +173,6 @@
 "cat": "Lingerie",
 "cores": [
 {
-"n": "Branco",
-"h": "#fbfaf6",
-"f": null,
-"x": [],
-"e": {
-"P": 6,
-"M": 1,
-"G": 13,
-"GG": 0,
-"38": 13
-}
-},
-{
 "n": "Bronze",
 "h": "linear-gradient(135deg,#e3b98a,#a86a35 55%,#6e4320)",
 "f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20250401144132_6528329_e_e.jpg",
@@ -198,6 +185,19 @@
 "G": 10,
 "GG": 19,
 "38": 0
+}
+},
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": null,
+"x": [],
+"e": {
+"P": 6,
+"M": 1,
+"G": 13,
+"GG": 0,
+"38": 13
 }
 }
 ]
@@ -1136,6 +1136,17 @@
 "cat": "Acessórios",
 "cores": [
 {
+"n": "Off white",
+"h": "#f3ecdc",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/2/20230622101111_look112_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/2/20230622101111_look111_e.jpg"
+],
+"e": {
+"U": 25
+}
+},
+{
 "n": "Branco",
 "h": "#fbfaf6",
 "f": null,
@@ -1151,17 +1162,6 @@
 "x": [],
 "e": {
 "U": 18
-}
-},
-{
-"n": "Off white",
-"h": "#f3ecdc",
-"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/2/20230622101111_look112_e.jpg",
-"x": [
-"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/2/20230622101111_look111_e.jpg"
-],
-"e": {
-"U": 25
 }
 }
 ]
