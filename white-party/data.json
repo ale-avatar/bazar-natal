@@ -488,9 +488,8 @@
 {
 "n": "Branco",
 "h": "#fbfaf6",
-"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20240327201933_ensaio1928229_e.jpg",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20240327201933_ensaio19281629_e.jpg",
 "x": [
-"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20240327201933_ensaio19281629_e.jpg",
 "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20240327201934_ensaio19281529_e.jpg"
 ],
 "e": {
@@ -762,6 +761,37 @@
 ]
 },
 {
+"id": "6006",
+"nome": "Erika (vinil)",
+"desc": "Blusinha",
+"cod": "6006",
+"preco": 149.9,
+"de": 269.7,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Noite e festa",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": null,
+"x": [],
+"e": {
+"P": 6,
+"M": 22,
+"G": 19,
+"GG": 11,
+"EXG": 5
+}
+}
+]
+},
+{
 "id": "6012",
 "nome": "Maysa",
 "desc": "Vestido",
@@ -797,7 +827,7 @@
 },
 {
 "id": "6007",
-"nome": "Erika",
+"nome": "Erika (vinil)",
 "desc": "Saia",
 "cod": "6007",
 "preco": 139.9,
@@ -940,11 +970,10 @@
 {
 "n": "Gold",
 "h": "linear-gradient(135deg,#f1dfa8,#c9a35a 55%,#8c6a2c)",
-"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20230817160355_foto27012023094525_e.jpg",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20230828211025_64_e.jpg",
 "x": [
-"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20230817160354_foto27012023094326_e.jpg",
-"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20230817160736_foto27012023112928_e.jpg",
-"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20230817160735_foto27012023113345_e.jpg"
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20230828211025_63_e1.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20230828211025_65_e.jpg"
 ],
 "e": {
 "P": 4,
@@ -956,8 +985,11 @@
 {
 "n": "Prata",
 "h": "linear-gradient(135deg,#f4f4f4,#b9b9b9 55%,#8a8a8a)",
-"f": null,
-"x": [],
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20230817160736_foto27012023112928_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20230817160735_foto27012023113345_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/6/20260304153552_43281329_e.jpg"
+],
 "e": {
 "P": 15,
 "M": 17,
@@ -1119,6 +1151,29 @@
 "x": [],
 "e": {
 "U": 21
+}
+}
+]
+},
+{
+"id": "6005",
+"nome": "Erika (vinil)",
+"desc": "Meia",
+"cod": "6005",
+"preco": 189.9,
+"de": 269.7,
+"tam": [
+"U"
+],
+"cat": "Acessórios",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": null,
+"x": [],
+"e": {
+"U": 18
 }
 }
 ]
