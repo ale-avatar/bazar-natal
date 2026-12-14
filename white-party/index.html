@@ -81,6 +81,9 @@ button:focus-visible,a:focus-visible,input:focus-visible{outline:2px solid var(-
 .r1 h3{font-size:clamp(26px,6.5vw,32px)}
 .r1 small{display:block;color:var(--mut);font-size:12px;letter-spacing:.02em;margin-top:3px}
 .pr{display:flex;flex-direction:column;align-items:flex-end;line-height:1;text-align:right}
+.pr s{font-family:"Cormorant Garamond",serif;font-style:italic;font-size:16px;color:var(--mut);text-decoration-color:#b0412f;text-decoration-thickness:1.5px;margin-bottom:2px}
+.pr b span{font-size:.6em}
+.off{position:absolute;z-index:3;right:10px;top:10px;background:#b0412f;color:#fff;font-weight:600;font-size:13px;letter-spacing:.04em;border-radius:999px;padding:4px 10px;box-shadow:0 4px 10px rgba(0,0,0,.15)}
 .pr b{font-family:"Cormorant Garamond",serif;font-style:italic;font-weight:700;font-size:clamp(26px,6.6vw,32px);white-space:nowrap}
 .r0{display:flex;justify-content:space-between;align-items:center;gap:8px;font-size:13px;color:var(--mut);border-top:1px solid rgba(201,163,90,.25);padding-top:8px}
 .r0 b{color:var(--ink);font-weight:500}
@@ -195,7 +198,7 @@ let bag=[];try{bag=JSON.parse(localStorage.getItem("dl-white-bag")||"[]")}catch(
 let fC="all",fS="all";
 const save=()=>{try{localStorage.setItem("dl-white-bag",JSON.stringify(bag))}catch(e){}};
 $("upd").textContent=J.upd?"Disponibilidade consultada em "+J.upd+".":"";
-$("cnt").textContent=`${DATA.length} modelos em branco, pérola e dourado.`;
+$("cnt").textContent=`${DATA.length} modelos em branco, pérola e dourado, com preços especiais de Réveillon.`;
 const ORDER=["PP","P","M","G","GG","XG","EXG","U"];
 const sizes=[...new Set(DATA.flatMap(m=>m.tam))].sort((a,b)=>ORDER.indexOf(a)-ORDER.indexOf(b));
 function renderFilters(){
@@ -217,7 +220,7 @@ function bdHTML(m){
   const unk=c.e===null,total=c.e?Object.values(c.e).reduce((a,b)=>a+b,0):null,a=s.t?avail(c,s.t):null;
   const flag=unk?`<span class="w">· a confirmar</span>`:(s.t&&a>0&&a<=2)?`<span class="w">· últimas no ${esc(s.t)}</span>`:(total!==null&&total<=3)?`<span class="w">· últimas peças</span>`:"";
   const szs=m.tam.map(t=>{const v=avail(c,t);return `<button data-act="t" data-t="${t}" class="${s.t===t?"on":""}" ${v===0?"disabled":""}>${t}</button>`}).join("");
-  return `<div class="r1"><div><h3 class="gt">${esc(m.nome)}</h3><small>${esc(m.desc)} · cód. ${esc(m.cod)}</small></div><div class="pr"><b class="gt">${brl(m.preco)}</b></div></div>
+  return `<div class="r1"><div><h3 class="gt">${esc(m.nome)}</h3><small>${esc(m.desc)} · cód. ${esc(m.cod)}</small></div><div class="pr">${m.de?`<s>De ${brl(m.de)}</s>`:""}<b class="gt">${m.de?"<span>Por </span>":""}${brl(m.preco)}</b></div></div>
     <div class="r0"><span>Cor: <b>${esc(c.n)}</b> ${flag}</span></div>
     <div class="r2"><div class="sz" role="group" aria-label="Tamanhos">${szs}</div><button class="add" data-act="add" ${s.t?"":"disabled"} aria-label="Adicionar à sacola">${BAG}</button></div>
     ${s.t?"":`<p class="hint">Deslize as fotos, escolha o tamanho e adicione.</p>`}`;
@@ -229,7 +232,7 @@ function card(m){
   <svg class="cn tl"><use href="#corner"/></svg><svg class="cn tr" style="transform:scaleX(-1)"><use href="#corner"/></svg><svg class="cn bl" style="transform:scaleY(-1)"><use href="#corner"/></svg><svg class="cn br" style="transform:scale(-1)"><use href="#corner"/></svg>
   <div class="ph">
     <div class="car" tabindex="0" aria-label="Fotos de ${esc(m.nome)}">${slides}</div>
-    ${m.tag?`<span class="tag">${esc(m.tag)}</span>`:""}
+    ${m.de?`<span class="off">−${Math.round((1-m.preco/m.de)*100)}%</span>`:""}
     ${L.length>1?`<span class="cnt"><b>1</b> / ${L.length}</span><button class="nav pv" data-act="pv" aria-label="Foto anterior">${AR(0)}</button><button class="nav nx" data-act="nx" aria-label="Próxima foto">${AR(1)}</button>`:""}
     ${m.cores.length>1?`<div class="pal" role="group" aria-label="Cores">${palHTML(m)}</div>`:""}
   </div>
