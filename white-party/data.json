@@ -502,6 +502,33 @@
 ]
 },
 {
+"id": "x2290",
+"nome": "Fuji",
+"desc": "Saia",
+"cod": "2290",
+"preco": 89.0,
+"de": 119.7,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260617145816_6a32e0385d168.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260617145816_6a32e038aa3f4.jpg"
+],
+"e": null
+}
+]
+},
+{
 "id": "2296",
 "nome": "Adelle",
 "desc": "Corselet",
@@ -561,6 +588,62 @@
 "GG": 5,
 "EXG": 10
 }
+}
+]
+},
+{
+"id": "x2232",
+"nome": "Thaís",
+"desc": "Conjunto",
+"cod": "2232",
+"preco": 189.0,
+"de": 239.9,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20261027144808_6ae0e3d820082.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20261027144808_6ae0e3d810afb.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20261027144808_6ae0e3d80b624.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "x2279",
+"nome": "Fuji",
+"desc": "Conjunto",
+"cod": "2279",
+"preco": 189.0,
+"de": 239.7,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20250617162535_8328829_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20250617162535_8428329_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20250617162535_81281029_e.jpg"
+],
+"e": null
 }
 ]
 },
@@ -682,6 +765,33 @@
 ]
 },
 {
+"id": "x2297",
+"nome": "Glória",
+"desc": "Corset",
+"cod": "2297",
+"preco": 329.0,
+"de": 379.9,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20261027132959_6ae0d187ca3e8.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20261027133053_6ae0d1bd083ca.jpg"
+],
+"e": null
+}
+]
+},
+{
 "id": "2298",
 "nome": "Marina",
 "desc": "Conjunto",
@@ -725,6 +835,190 @@
 ]
 },
 {
+"id": "x2291",
+"nome": "Charlotte",
+"desc": "Espartilho",
+"cod": "2291",
+"preco": 149.0,
+"de": null,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260612111117_6a2c138532bd2.jpg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "xMORG",
+"nome": "Morgana",
+"desc": "Cropped",
+"cod": "MORG",
+"preco": 344.7,
+"de": null,
+"tam": [
+"P",
+"M",
+"G",
+"GG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Prata",
+"h": "linear-gradient(135deg,#f4f4f4,#b9b9b9 55%,#8a8a8a)",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20260925205311_6ab70967eaa3e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/4/20260925205311_6ab70967d311d.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "x2230",
+"nome": "Diamond",
+"desc": "Cropped",
+"cod": "2230",
+"preco": 239.0,
+"de": 389.7,
+"tam": [
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": null,
+"x": [],
+"e": {
+"M": 1,
+"G": 2,
+"GG": 14,
+"EXG": 3
+}
+}
+]
+},
+{
+"id": "x2249",
+"nome": "Julia",
+"desc": "Conjunto",
+"cod": "2249",
+"preco": 169.0,
+"de": 254.7,
+"tam": [
+"G",
+"GG",
+"EXG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": null,
+"x": [],
+"e": {
+"G": 6,
+"GG": 8,
+"EXG": 11
+}
+}
+]
+},
+{
+"id": "x2234",
+"nome": "Estela",
+"desc": "Conjunto",
+"cod": "2234",
+"preco": 189.0,
+"de": null,
+"tam": [
+"P",
+"M",
+"G",
+"GG"
+],
+"cat": "Lingerie",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": null,
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "x1057",
+"nome": "Daniela",
+"desc": "Body",
+"cod": "1057",
+"preco": 169.0,
+"de": 239.7,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Bodies",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/13/20250415155942_9528329_e.jpg",
+"x": [],
+"e": null
+}
+]
+},
+{
+"id": "x1056",
+"nome": "Ibiza",
+"desc": "Body",
+"cod": "1056",
+"preco": 169.0,
+"de": 239.7,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Bodies",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/13/20251125151750_23281129_e.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/13/20251125151750_2528829_e.jpg",
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20241206163249_15228229_e.jpg"
+],
+"e": null
+}
+]
+},
+{
 "id": "6009",
 "nome": "Laika",
 "desc": "Body",
@@ -761,12 +1055,12 @@
 ]
 },
 {
-"id": "6006",
-"nome": "Erika (vinil)",
-"desc": "Blusinha",
-"cod": "6006",
-"preco": 149.9,
-"de": 269.7,
+"id": "x2292",
+"nome": "Marrie",
+"desc": "Body",
+"cod": "2292",
+"preco": 189.0,
+"de": 219.9,
 "tam": [
 "P",
 "M",
@@ -774,7 +1068,31 @@
 "GG",
 "EXG"
 ],
-"cat": "Noite e festa",
+"cat": "Bodies",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": "https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260723165953_6a6272b9e98ec.jpg",
+"x": [
+"https://imagens.viashopmoda.com.br/upload/SaoPaulo_DesejoLascivo/colecoes/1/20260723165953_6a6272b9b9d15.jpg"
+],
+"e": null
+}
+]
+},
+{
+"id": "x1017",
+"nome": "Cancum",
+"desc": "Body",
+"cod": "1017",
+"preco": 99.0,
+"de": 224.9,
+"tam": [
+"GG",
+"EXG"
+],
+"cat": "Bodies",
 "cores": [
 {
 "n": "Branco",
@@ -782,11 +1100,95 @@
 "f": null,
 "x": [],
 "e": {
-"P": 6,
-"M": 22,
-"G": 19,
-"GG": 11,
-"EXG": 5
+"GG": 1,
+"EXG": 1
+}
+}
+]
+},
+{
+"id": "x1018",
+"nome": "Maldivas",
+"desc": "Body",
+"cod": "1018",
+"preco": 99.9,
+"de": 194.7,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Bodies",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": null,
+"x": [],
+"e": {
+"P": 10,
+"M": 5,
+"G": 1,
+"GG": 6,
+"EXG": 2
+}
+}
+]
+},
+{
+"id": "x1055",
+"nome": "Gracyanne",
+"desc": "Body",
+"cod": "1055",
+"preco": 89.0,
+"de": 164.7,
+"tam": [
+"P",
+"M",
+"G",
+"GG"
+],
+"cat": "Bodies",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": null,
+"x": [],
+"e": {
+"P": 7,
+"M": 4,
+"G": 13,
+"GG": 5
+}
+}
+]
+},
+{
+"id": "x1008",
+"nome": "Tulum",
+"desc": "Body",
+"cod": "1008",
+"preco": 119.0,
+"de": 179.7,
+"tam": [
+"P",
+"G",
+"GG"
+],
+"cat": "Bodies",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": null,
+"x": [],
+"e": {
+"P": 2,
+"G": 7,
+"GG": 9
 }
 }
 ]
@@ -948,6 +1350,37 @@
 "e": {
 "P": 8,
 "GG": 7
+}
+}
+]
+},
+{
+"id": "6006",
+"nome": "Erika (vinil)",
+"desc": "Blusinha",
+"cod": "6006",
+"preco": 149.9,
+"de": 269.7,
+"tam": [
+"P",
+"M",
+"G",
+"GG",
+"EXG"
+],
+"cat": "Noite e festa",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": null,
+"x": [],
+"e": {
+"P": 6,
+"M": 22,
+"G": 19,
+"GG": 11,
+"EXG": 5
 }
 }
 ]
@@ -1156,29 +1589,6 @@
 ]
 },
 {
-"id": "6005",
-"nome": "Erika (vinil)",
-"desc": "Meia",
-"cod": "6005",
-"preco": 189.9,
-"de": 269.7,
-"tam": [
-"U"
-],
-"cat": "Acessórios",
-"cores": [
-{
-"n": "Branco",
-"h": "#fbfaf6",
-"f": null,
-"x": [],
-"e": {
-"U": 18
-}
-}
-]
-},
-{
 "id": "7016",
 "nome": "Lethicia",
 "desc": "Chocker",
@@ -1240,6 +1650,84 @@
 "x": [],
 "e": {
 "U": 8
+}
+}
+]
+},
+{
+"id": "x7038",
+"nome": "Diamond",
+"desc": "Chocker",
+"cod": "7038",
+"preco": 39.9,
+"de": 56.7,
+"tam": [
+"U"
+],
+"cat": "Acessórios",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": null,
+"x": [],
+"e": {
+"U": 7
+}
+}
+]
+},
+{
+"id": "6005",
+"nome": "Erika (vinil)",
+"desc": "Meia",
+"cod": "6005",
+"preco": 189.9,
+"de": 269.7,
+"tam": [
+"U"
+],
+"cat": "Acessórios",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": null,
+"x": [],
+"e": {
+"U": 18
+}
+}
+]
+},
+{
+"id": "x7000",
+"nome": "Glória",
+"desc": "Chocker",
+"cod": "7000",
+"preco": 44.9,
+"de": null,
+"tam": [
+"U"
+],
+"cat": "Acessórios",
+"cores": [
+{
+"n": "Branco",
+"h": "#fbfaf6",
+"f": null,
+"x": [],
+"e": {
+"U": 39
+}
+},
+{
+"n": "Marfim",
+"h": "#efe3c6",
+"f": null,
+"x": [],
+"e": {
+"U": 29
 }
 }
 ]
