@@ -197,7 +197,7 @@ const st={};DATA.forEach(m=>st[m.id]={c:0,t:null});
 let bag=[];try{bag=JSON.parse(localStorage.getItem("dl-white-bag")||"[]")}catch(e){}
 let fC="all",fS="all";
 const save=()=>{try{localStorage.setItem("dl-white-bag",JSON.stringify(bag))}catch(e){}};
-$("upd").textContent=J.upd?"Disponibilidade consultada em "+J.upd+".":"";
+$("upd").textContent=J.upd?"Estoque do Hunter de "+J.upd+".":"";
 $("cnt").textContent=`${DATA.length} modelos em branco, pérola e dourado, com preços especiais de Réveillon.`;
 const ORDER=["PP","P","M","G","GG","XG","EXG","U"];
 const sizes=[...new Set(DATA.flatMap(m=>m.tam))].sort((a,b)=>ORDER.indexOf(a)-ORDER.indexOf(b));
