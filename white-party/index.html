@@ -188,7 +188,7 @@ s.innerHTML=h})();
 
 (async()=>{
 let J;try{J=await (await fetch("data.json?v="+Date.now(),{cache:"no-store"})).json()}catch(e){document.getElementById("grid").innerHTML='<p class="empty">Não foi possível carregar o catálogo. Atualize a página.</p>';return}
-const DATA=J.modelos,CATS=J.cats,WA="5511948444085";
+const DATA=J.modelos.slice().sort((a,b)=>(b.cores.some(c=>c.f)?1:0)-(a.cores.some(c=>c.f)?1:0)),CATS=J.cats,WA="5511948444085";
 const brl=v=>v.toLocaleString("pt-BR",{style:"currency",currency:"BRL"});
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 const $=id=>document.getElementById(id);
